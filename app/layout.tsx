@@ -42,6 +42,9 @@ export const metadata: Metadata = {
     apple: "/apple-touch-icon.png",
     other: [{ rel: "icon", url: "/icon-512.png", sizes: "512x512" }],
   },
+  verification: {
+    google: "aymS2dNKn0kZ0j76Jb1V-KhimyErAMqwledSqensoD0",
+  },
   robots: {
     index: true,
     follow: true,
