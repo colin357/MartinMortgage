@@ -5,9 +5,9 @@ import FAQ from "@/components/FAQ";
 
 export const metadata: Metadata = {
   title:
-    "Realtor Webinar | Get More Business and Help Your Sellers Move Faster | Oct 21",
+    "Realtor Webinar | Get More Business and Help Your Sellers Move Faster | Dec 9",
   description:
-    "Free webinar for real estate agents: win the listings stuck behind “we’d sell, but where would we go?” Buy-before-you-sell and bridge financing, non-contingent offers and faster listing timelines. Wednesday, October 21 at 11:00 AM ET on Zoom.",
+    "Free webinar for real estate agents: win the listings stuck behind “we’d sell, but where would we go?” Buy-before-you-sell and bridge financing, non-contingent offers and faster listing timelines. Wednesday, December 9 at 1:00 PM ET on Zoom.",
   keywords: [
     "realtor webinar Raleigh",
     "real estate agent webinar",
@@ -20,9 +20,14 @@ export const metadata: Metadata = {
   ],
 };
 
+// Zoom registration page for the Dec 9 session. The Oct 21 Zoom webinar has
+// ended, so leave this empty until Michael creates the new one; registrants
+// then get the join link by email instead of a dead Zoom page.
+const ZOOM_REGISTRATION_URL = "";
+
 const details = [
-  { label: "Date", value: "Wednesday, October 21" },
-  { label: "Time", value: "11:00 AM ET" },
+  { label: "Date", value: "Wednesday, December 9" },
+  { label: "Time", value: "1:00 PM ET" },
   { label: "Cost", value: "Free to attend" },
   { label: "Where", value: "Zoom — join link sent when you register" },
 ];
@@ -90,14 +95,16 @@ const faqItems = [
       "No. The webinar is free and there's no obligation of any kind.",
   },
   {
-    question: "How do I join on October 21?",
-    answer:
-      "After you sign up on this page, you'll be taken to finish a quick Zoom registration. Zoom then emails you a confirmation with your personal join link and a calendar invite. At 11:00 AM ET on Wednesday, October 21, click that link to join.",
+    question: "How do I join on December 9?",
+    answer: ZOOM_REGISTRATION_URL
+      ? "After you sign up on this page, you'll be taken to finish a quick Zoom registration. Zoom then emails you a confirmation with your personal join link and a calendar invite. At 1:00 PM ET on Wednesday, December 9, click that link to join."
+      : "Sign up on this page and we'll email you the Zoom join link before the webinar. At 1:00 PM ET on Wednesday, December 9, click that link to join.",
   },
   {
-    question: "I didn't get the Zoom confirmation email. What should I do?",
-    answer:
-      "Check your spam or promotions folder for an email from Zoom first. If it isn't there, make sure you completed the Zoom registration step after signing up here, or call or text Michael at (919) 612-9978 and we'll get you sorted.",
+    question: "I didn't get the Zoom link email. What should I do?",
+    answer: ZOOM_REGISTRATION_URL
+      ? "Check your spam or promotions folder for an email from Zoom first. If it isn't there, make sure you completed the Zoom registration step after signing up here, or call or text Michael at (919) 612-9978 and we'll get you sorted."
+      : "Check your spam or promotions folder first. If it isn't there, call or text Michael at (919) 612-9978 and we'll get you sorted.",
   },
   {
     question: "Will this be a sales pitch?",
@@ -125,7 +132,7 @@ export default function RealtorWebinarPage() {
             <div>
               <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-accent-400/20 rounded-full mb-6">
                 <span className="text-accent-200 text-sm font-medium uppercase tracking-widest">
-                  Free Webinar · Wed Oct 21 · 11:00 AM ET
+                  Free Webinar · Wed Dec 9 · 1:00 PM ET
                 </span>
               </span>
               <p className="text-accent-300 font-semibold uppercase tracking-widest text-sm mb-3">
@@ -167,12 +174,16 @@ export default function RealtorWebinarPage() {
             <div id="register" className="scroll-mt-28">
               <WebinarForm
                 webinarName="Realtor Webinar — Get More Business and Help Your Sellers Move Faster"
-                registrationDate="Oct 21"
-                zoomRegistrationUrl="https://fairwaymc.zoom.us/webinar/register/WN_jNiyDdTXTCuAEr96VIxqBA"
+                registrationDate="Dec 9"
+                zoomRegistrationUrl={ZOOM_REGISTRATION_URL || undefined}
                 showBrokerage
                 showPrivacyNote={false}
                 subheadline="Free for agents. Takes about 20 seconds."
-                confirmation="See you Wednesday, October 21 at 11:00 AM ET."
+                confirmation={
+                  ZOOM_REGISTRATION_URL
+                    ? "See you Wednesday, December 9 at 1:00 PM ET."
+                    : "We\u2019ll email you the Zoom link before we go live. See you Wednesday, December 9 at 1:00 PM ET."
+                }
               />
             </div>
           </div>
@@ -196,7 +207,7 @@ export default function RealtorWebinarPage() {
             listing waits with them.
           </p>
           <p className="text-gray-600 text-lg leading-relaxed">
-            On Wednesday, October 21 we&apos;ll show you how to solve the
+            On Wednesday, December 9 we&apos;ll show you how to solve the
             timing problem with financing, so your sellers can buy first, list
             on their schedule, and you can take the listing now instead of
             &ldquo;sometime next year.&rdquo;
@@ -304,11 +315,12 @@ export default function RealtorWebinarPage() {
       <section className="bg-primary-800 py-16">
         <div className="container-max px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="font-sans text-2xl md:text-3xl font-black text-white mb-4">
-            Wednesday, October 21 · 11:00 AM ET
+            Wednesday, December 9 · 1:00 PM ET
           </h2>
           <p className="text-primary-100 mb-8 max-w-xl mx-auto">
-            Register free, confirm your seat on Zoom, and your personal join
-            link and calendar invite land in your inbox.
+            {ZOOM_REGISTRATION_URL
+              ? "Register free, confirm your seat on Zoom, and your personal join link and calendar invite land in your inbox."
+              : "Register free and your Zoom join link lands in your inbox before we go live."}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="#register" className="btn-accent text-sm px-8 py-3">
@@ -327,7 +339,7 @@ export default function RealtorWebinarPage() {
       <FAQ
         items={faqItems}
         title="Webinar FAQ"
-        subtitle="Everything you need to know before Wednesday, October 21"
+        subtitle="Everything you need to know before Wednesday, December 9"
       />
 
       {/* Disclosure */}
