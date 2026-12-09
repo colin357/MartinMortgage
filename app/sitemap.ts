@@ -16,6 +16,7 @@ const legacyRoutes: { path: string; priority: number }[] = [
   { path: "/investor-webinar", priority: 0.6 },
   { path: "/realtor-webinar", priority: 0.6 },
   { path: "/ai-agent-lab", priority: 0.6 },
+  { path: "/appraiser-panel", priority: 0.6 },
   { path: "/rrar-panel", priority: 0.5 },
   { path: "/local-favorites", priority: 0.5 },
 ];
