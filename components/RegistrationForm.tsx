@@ -9,7 +9,21 @@ const experienceOptions = [
   "10+ years",
 ];
 
-export default function RegistrationForm() {
+type RegistrationFormProps = {
+  /** Sent to /api/lead as loanType so the team can tell events apart. */
+  eventName?: string;
+  /** Shown after a successful registration. */
+  confirmation?: string;
+  subtitle?: string;
+  submitLabel?: string;
+};
+
+export default function RegistrationForm({
+  eventName = "RRAR Agent Power Panel — Aug 18 Registration",
+  confirmation = "We'll send you a confirmation with the location details and a reminder before the panel. See you Tuesday, August 18 at 10:00 AM.",
+  subtitle = "Free for agents. Takes about 30 seconds.",
+  submitLabel = "Register Free",
+}: RegistrationFormProps = {}) {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isComplete, setIsComplete] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -30,7 +44,7 @@ export default function RegistrationForm() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           ...payload,
-          loanType: "RRAR Agent Power Panel — Aug 18 Registration",
+          loanType: eventName,
         }),
       });
       if (!res.ok) throw new Error("Request failed");
@@ -54,7 +68,7 @@ export default function RegistrationForm() {
           Save Your Seat
         </h2>
         <p className="text-navy-200 text-sm">
-          Free for agents. Takes about 30 seconds.
+          {subtitle}
         </p>
       </div>
 
@@ -70,8 +84,7 @@ export default function RegistrationForm() {
               You&apos;re registered!
             </h3>
             <p className="text-gray-600 text-sm leading-relaxed max-w-sm mx-auto">
-              We&apos;ll send you a confirmation with the location details and a
-              reminder before the panel. See you Tuesday, August 18 at 10:00 AM.
+              {confirmation}
             </p>
           </div>
         ) : (
@@ -205,7 +218,7 @@ export default function RegistrationForm() {
               disabled={isSubmitting}
               className="btn-primary w-full text-sm py-3 disabled:opacity-60"
             >
-              {isSubmitting ? "Registering..." : "Register Free"}
+              {isSubmitting ? "Registering..." : submitLabel}
             </button>
           </form>
         )}
