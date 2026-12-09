@@ -5,9 +5,9 @@ import FAQ from "@/components/FAQ";
 
 export const metadata: Metadata = {
   title:
-    "Realtor Webinar | Get More Business and Help Your Sellers Move Faster | Dec 9",
+    "Realtor Webinar | Get More Business and Help Your Sellers Move Faster | Jan 14",
   description:
-    "Free webinar for real estate agents: win the listings stuck behind “we’d sell, but where would we go?” Buy-before-you-sell and bridge financing, non-contingent offers and faster listing timelines. Wednesday, December 9 at 1:00 PM ET on Zoom.",
+    "Free webinar for real estate agents: win the listings stuck behind “we’d sell, but where would we go?” Buy-before-you-sell and bridge financing, non-contingent offers and faster listing timelines. Thursday, January 14 at 11:00 AM ET on Zoom.",
   keywords: [
     "realtor webinar Raleigh",
     "real estate agent webinar",
@@ -20,14 +20,14 @@ export const metadata: Metadata = {
   ],
 };
 
-// Zoom registration page for the Dec 9 session. The Oct 21 Zoom webinar has
+// Zoom registration page for the Jan 14 session. The Oct 21 Zoom webinar has
 // ended, so leave this empty until Michael creates the new one; registrants
 // then get the join link by email instead of a dead Zoom page.
 const ZOOM_REGISTRATION_URL = "";
 
 const details = [
-  { label: "Date", value: "Wednesday, December 9" },
-  { label: "Time", value: "1:00 PM ET" },
+  { label: "Date", value: "Thursday, January 14" },
+  { label: "Time", value: "11:00 AM ET · 30 minutes" },
   { label: "Cost", value: "Free to attend" },
   { label: "Where", value: "Zoom — join link sent when you register" },
 ];
@@ -95,10 +95,10 @@ const faqItems = [
       "No. The webinar is free and there's no obligation of any kind.",
   },
   {
-    question: "How do I join on December 9?",
+    question: "How do I join on January 14?",
     answer: ZOOM_REGISTRATION_URL
-      ? "After you sign up on this page, you'll be taken to finish a quick Zoom registration. Zoom then emails you a confirmation with your personal join link and a calendar invite. At 1:00 PM ET on Wednesday, December 9, click that link to join."
-      : "Sign up on this page and we'll email you the Zoom join link before the webinar. At 1:00 PM ET on Wednesday, December 9, click that link to join.",
+      ? "After you sign up on this page, you'll be taken to finish a quick Zoom registration. Zoom then emails you a confirmation with your personal join link and a calendar invite. At 11:00 AM ET on Thursday, January 14, click that link to join."
+      : "Sign up on this page and we'll email you the Zoom join link before the webinar. At 11:00 AM ET on Thursday, January 14, click that link to join.",
   },
   {
     question: "I didn't get the Zoom link email. What should I do?",
@@ -132,7 +132,7 @@ export default function RealtorWebinarPage() {
             <div>
               <span className="inline-flex items-center gap-2 px-4 py-1.5 bg-accent-400/20 rounded-full mb-6">
                 <span className="text-accent-200 text-sm font-medium uppercase tracking-widest">
-                  Free Webinar · Wed Dec 9 · 1:00 PM ET
+                  Free Webinar · Thu Jan 14 · 11:00 AM ET
                 </span>
               </span>
               <p className="text-accent-300 font-semibold uppercase tracking-widest text-sm mb-3">
@@ -174,15 +174,15 @@ export default function RealtorWebinarPage() {
             <div id="register" className="scroll-mt-28">
               <WebinarForm
                 webinarName="Realtor Webinar — Get More Business and Help Your Sellers Move Faster"
-                registrationDate="Dec 9"
+                registrationDate="Jan 14"
                 zoomRegistrationUrl={ZOOM_REGISTRATION_URL || undefined}
                 showBrokerage
                 showPrivacyNote={false}
                 subheadline="Free for agents. Takes about 20 seconds."
                 confirmation={
                   ZOOM_REGISTRATION_URL
-                    ? "See you Wednesday, December 9 at 1:00 PM ET."
-                    : "We\u2019ll email you the Zoom link before we go live. See you Wednesday, December 9 at 1:00 PM ET."
+                    ? "See you Thursday, January 14 at 11:00 AM ET."
+                    : "We\u2019ll email you the Zoom link before we go live. See you Thursday, January 14 at 11:00 AM ET."
                 }
               />
             </div>
@@ -207,7 +207,7 @@ export default function RealtorWebinarPage() {
             listing waits with them.
           </p>
           <p className="text-gray-600 text-lg leading-relaxed">
-            On Wednesday, December 9 we&apos;ll show you how to solve the
+            On Thursday, January 14 we&apos;ll show you how to solve the
             timing problem with financing, so your sellers can buy first, list
             on their schedule, and you can take the listing now instead of
             &ldquo;sometime next year.&rdquo;
@@ -315,7 +315,7 @@ export default function RealtorWebinarPage() {
       <section className="bg-primary-800 py-16">
         <div className="container-max px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="font-sans text-2xl md:text-3xl font-black text-white mb-4">
-            Wednesday, December 9 · 1:00 PM ET
+            Thursday, January 14 · 11:00 AM ET
           </h2>
           <p className="text-primary-100 mb-8 max-w-xl mx-auto">
             {ZOOM_REGISTRATION_URL
@@ -339,7 +339,7 @@ export default function RealtorWebinarPage() {
       <FAQ
         items={faqItems}
         title="Webinar FAQ"
-        subtitle="Everything you need to know before Wednesday, December 9"
+        subtitle="Everything you need to know before Thursday, January 14"
       />
 
       {/* Disclosure */}
