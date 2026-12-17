@@ -8,6 +8,7 @@ const GOALS = [
   "Buy my first home",
   "Buy my next home",
   "Buy before selling",
+  "Down payment assistance",
   "Relocate",
   "Build / buy new construction",
   "Use my VA benefit",

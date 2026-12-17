@@ -7,7 +7,7 @@ import { useState } from "react";
 const loanPrograms = [
   { name: "Home Purchase",           href: "/purchase" },
   { name: "Refinance",               href: "/refinance" },
-  { name: "Down Payment Assistance", href: "/down-payment-assistance" },
+  { name: "Down Payment Assistance Program", href: "/down-payment-assistance" },
   { name: "Investor Loans",          href: "/investors" },
   { name: "New Construction",        href: "/new-construction" },
 ];

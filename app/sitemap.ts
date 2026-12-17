@@ -8,7 +8,6 @@ const baseUrl = SITE_URL;
 const legacyRoutes: { path: string; priority: number }[] = [
   { path: "/purchase", priority: 0.7 },
   { path: "/refinance", priority: 0.7 },
-  { path: "/down-payment-assistance", priority: 0.7 },
   { path: "/investors", priority: 0.6 },
   { path: "/new-construction", priority: 0.6 },
   { path: "/bridge", priority: 0.6 },

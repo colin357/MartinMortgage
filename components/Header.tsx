@@ -12,7 +12,7 @@ const navigation = [
     children: [
       { name: "Purchase",                   href: "/purchase" },
       { name: "Refinance",                  href: "/refinance" },
-      { name: "Down Payment Assistance",    href: "/down-payment-assistance" },
+      { name: "Down Payment Assistance Program",    href: "/down-payment-assistance" },
       { name: "Investors",                  href: "/investors" },
       { name: "New Construction",           href: "/new-construction" },
       { name: "Bridge Loans",               href: "/bridge" },

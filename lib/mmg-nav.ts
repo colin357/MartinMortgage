@@ -10,7 +10,7 @@ export type MmgLink = {
   blurb?: string;
 };
 
-/** The six buyer pages that hang off the "Buy" dropdown. */
+/** The buyer pages that hang off the "Buy" dropdown. */
 export const buyPages: MmgLink[] = [
   {
     name: "First-Time Buyers",
@@ -26,6 +26,11 @@ export const buyPages: MmgLink[] = [
     name: "New Construction & Renovation",
     href: "/new-construction-renovation",
     blurb: "I'm building, buying new, or renovating.",
+  },
+  {
+    name: "Down Payment Assistance Program",
+    href: "/down-payment-assistance",
+    blurb: "I need help with my down payment or closing costs.",
   },
   { name: "VA Buyers", href: "/va-buyers", blurb: "I've earned this benefit." },
   {
@@ -60,6 +65,7 @@ export const mmgRoutes: { path: string; priority: number }[] = [
   { path: "/new-construction-renovation", priority: 0.8 },
   { path: "/va-buyers", priority: 0.8 },
   { path: "/flexible-financing", priority: 0.8 },
+  { path: "/down-payment-assistance", priority: 0.8 },
   { path: "/relocation", priority: 0.7 },
   { path: "/financial-literacy", priority: 0.7 },
 ];
