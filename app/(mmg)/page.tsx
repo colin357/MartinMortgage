@@ -61,8 +61,8 @@ export default function Page() {
             </div>
       </div>
       <div className="hero-photo">
-      <div className="photo-frame">
-      <Image src="/images/mmg/michael-home-hero.jpg" width={900} height={1347} alt="Michael Martin, Raleigh mortgage advisor" sizes="(max-width: 900px) 100vw, 45vw" />
+      <div className="photo-frame photo-frame-wide">
+      <Image priority src="/images/mmg/team-home-hero.jpg" width={1600} height={1280} alt="Michael Martin and the Martin Mortgage Group team in Raleigh" sizes="(max-width: 900px) 100vw, 45vw" />
       </div>
       <div className="hero-badge">
       <div className="num">400+</div>
