@@ -114,33 +114,78 @@ export default function MmgFooter() {
         </div>
 
         <div className="foot-legal">
-          <span className="eho">EQUAL HOUSING OPPORTUNITY</span>
+          <span className="eho-logo">
+            <Image
+              src="/images/mmg/equal-housing.png"
+              alt="Equal Housing Opportunity"
+              width={188}
+              height={199}
+            />
+          </span>
+          Michael Martin, Branch Manager | Senior Loan Officer, {CONTACT.nmls} ·
+          Martin Mortgage Group · Fairway Home Mortgage
           <br />
-          Michael Martin, {CONTACT.nmls} · Martin Mortgage Group · Fairway Home
-          Mortgage.{" "}
-          {/* ============================================================
-              COMPLIANCE PLACEHOLDER — DO NOT LAUNCH WITHOUT REPLACING
-              Fairway marketing/compliance has been emailed. The bracketed
-              text below stands in for the corporate disclosure block:
-              Fairway corporate NMLS ID, branch address, state licensing
-              disclosures and complaint contact. Replace with the exact
-              language compliance returns, then delete this comment.
-              ============================================================ */}
-          [Placeholder: Fairway corporate NMLS ID, branch address, licensing
-          disclosures, complaint contact, and required state-specific language
-          to be inserted and verified by Fairway compliance before
-          publication.] *Pre-approval is based on a preliminary review of
-          credit information provided to Fairway Independent Mortgage
-          Corporation, which has not been reviewed by underwriting. If you have
-          submitted verifying documentation, you have done so voluntarily.
-          Final loan approval is subject to a full underwriting review of
-          support documentation including, but not limited to, applicants&apos;
-          creditworthiness, assets, income information, and a satisfactory
-          appraisal. This information is not intended to be an indication of
-          loan qualification, loan approval or commitment to lend. Not all
-          customers will qualify. Information, rates and programs are subject
-          to change without notice. All products are subject to credit and
-          property approval. Equal Housing Opportunity.
+          <br />
+          {/* Fairway Marketing Compliance Guide 2026, word for word: the
+              government-loans disclaimer (this site covers FHA, VA, USDA and
+              down payment assistance), the Virginia line with its required
+              live link, and the pre-approval trigger line. Do not reword.
+              Check for a new guide each January; the year changes with it. */}
+          Copyright©2026 Fairway Independent Mortgage Corporation doing business
+          as Fairway Home Mortgage. NMLS#2289. 4750 S. Biltmore Lane, Madison,
+          WI 53718, 1-866-912-4800. All rights reserved. Fairway is not
+          affiliated with any government agencies. This is not an offer to enter
+          into an agreement. Not all customers will qualify. Information, rates
+          and programs are subject to change without notice. All products are
+          subject to credit and property approval. Other restrictions and
+          limitations may apply. Equal Housing Opportunity. Fairway Independent
+          Mortgage Corporation NMLS ID #2289 (
+          <a
+            href="http://nmlsconsumeraccess.org/EntityDetails.aspx/company/2289"
+            target="_blank"
+            rel="noopener"
+          >
+            www.nmlsconsumeraccess.org
+          </a>
+          ).
+          <br />
+          <br />
+          *Pre-approval is based on a preliminary review of credit information
+          provided to Fairway Independent Mortgage Corporation, which has not
+          been reviewed by underwriting. If you have submitted verifying
+          documentation, you have done so voluntarily. Final loan approval is
+          subject to a full underwriting review of support documentation
+          including, but not limited to, applicants&apos; creditworthiness,
+          assets, income information, and a satisfactory appraisal.
+          <br />
+          <br />
+          {/* Links required by Fairway's Website Compliance Guidelines. */}
+          Licensed in{" "}
+          <a href="https://www.fairway.com/legal/legal-disclosures" target="_blank" rel="noopener">
+            NC, SC, VA
+          </a>{" "}
+          ·{" "}
+          <a href="https://www.fairway.com/legal/privacy-policy" target="_blank" rel="noopener">
+            Privacy Policy
+          </a>{" "}
+          ·{" "}
+          <a href="https://www.fairway.com/legal/terms-of-use" target="_blank" rel="noopener">
+            Terms of Use
+          </a>{" "}
+          ·{" "}
+          <a href="https://www.fairway.com/legal/legal-disclosures" target="_blank" rel="noopener">
+            Legal Disclosures
+          </a>{" "}
+          ·{" "}
+          <a href="http://nmlsconsumeraccess.org/EntityDetails.aspx/company/2289" target="_blank" rel="noopener">
+            NMLS Consumer Access
+          </a>
+          <br />
+          Complaints may be directed to{" "}
+          <a href="tel:8776990353">(877) 699-0353</a> or{" "}
+          <a href="mailto:customerservice@fairwaymc.com">
+            customerservice@fairwaymc.com
+          </a>
           <br />
           <br />© {new Date().getFullYear()} Martin Mortgage Group. All rights
           reserved. · Designed by{" "}

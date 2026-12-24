@@ -344,8 +344,10 @@ footer h4{color:#fff;font-family:var(--body);font-size:13px;letter-spacing:.14em
 footer ul{list-style:none;display:flex;flex-direction:column;gap:12px}
 footer a{text-decoration:none;transition:color .2s}
 footer a:hover{color:var(--bright)}
-.foot-legal{border-top:1px solid rgba(255,255,255,.1);padding-top:36px;font-size:11.5px;line-height:1.8;color:rgba(255,255,255,.45)}
-.foot-legal .eho{display:inline-block;border:1px solid rgba(255,255,255,.3);padding:4px 10px;border-radius:6px;margin-bottom:16px;font-size:10px;letter-spacing:.1em}
+.foot-legal{border-top:1px solid rgba(255,255,255,.1);padding-top:36px;font-size:11.5px;line-height:1.8;color:rgba(255,255,255,.7)}
+.foot-legal a{text-decoration:underline;text-underline-offset:2px}
+.foot-legal .eho-logo{display:block;width:76px;background:#fff;border-radius:8px;padding:8px;margin-bottom:16px}
+.foot-legal .eho-logo img{width:60px;height:auto}
 @media(max-width:1020px){.foot-grid{grid-template-columns:1fr 1fr;gap:40px}}
 @media(max-width:600px){.foot-grid{grid-template-columns:1fr}}
 
