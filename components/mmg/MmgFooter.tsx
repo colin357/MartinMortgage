@@ -40,6 +40,9 @@ export default function MmgFooter() {
             <h4>Explore</h4>
             <ul>
               <li>
+                <Link href="/raleigh-mortgage-lender">Raleigh Mortgage Lender</Link>
+              </li>
+              <li>
                 <Link href="/mmg-way">The MMG Way</Link>
               </li>
               <li>

@@ -57,6 +57,7 @@ export const primaryNav: (MmgLink & { children?: MmgLink[] })[] = [
 export const mmgRoutes: { path: string; priority: number }[] = [
   { path: "/", priority: 1 },
   { path: "/mmg-way", priority: 0.9 },
+  { path: "/raleigh-mortgage-lender", priority: 0.9 },
   { path: "/first-time-buyers", priority: 0.9 },
   { path: "/move-up-buyers", priority: 0.9 },
   { path: "/meet-michael", priority: 0.8 },
