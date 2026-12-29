@@ -7,12 +7,12 @@ import PageReviews from "@/components/mmg/PageReviews";
 import RelatedPages from "@/components/mmg/RelatedPages";
 
 export const metadata: Metadata = {
-  title: "First-Time Home Buyers in Raleigh, NC",
-  description: "Your first home comes with a lot of questions. That's normal. Martin Mortgage Group helps first-time buyers in NC, SC & VA understand their options and buy with confidence.",
+  title: "First-Time Home Buyers in Raleigh & the Triangle",
+  description: "First-time buyer help in Raleigh, Cary, Wake Forest, Durham and across the Triangle: low down payment loans, NC Home Advantage, and a plan before you shop.",
   alternates: { canonical: "/first-time-buyers" },
   openGraph: {
-    title: "First-Time Home Buyers in Raleigh, NC | Martin Mortgage Group",
-    description: "Your first home comes with a lot of questions. That's normal. Martin Mortgage Group helps first-time buyers in NC, SC & VA understand their options and buy with confidence.",
+    title: "First-Time Home Buyers in Raleigh & the Triangle | Martin Mortgage Group",
+    description: "First-time buyer help in Raleigh, Cary, Wake Forest, Durham and across the Triangle: low down payment loans, NC Home Advantage, and a plan before you shop.",
     url: "/first-time-buyers",
   },
 };
@@ -21,6 +21,14 @@ const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   mainEntity: [
+    {
+      "@type": "Question",
+      "name": "Which lenders help first-time home buyers in the Triangle?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Michael Martin and Martin Mortgage Group, powered by Fairway, help first-time buyers in Raleigh, Cary, Apex, Wake Forest, Durham and the rest of the Triangle. We compare low down payment conventional, FHA and VA loans, check whether you qualify for the NC Housing Finance Agency's NC Home Advantage Mortgage, and build a plan before you start touring homes."
+      }
+    },
     {
       "@type": "Question",
       "name": "Can I actually afford to buy?",
@@ -137,6 +145,17 @@ export default function Page() {
       </div>
       </div>
       </header>
+      <section className="chain" id="triangle" style={{ background: "#fff", paddingTop: "72px", paddingBottom: "8px" }}>
+      <div className="wrap" style={{ maxWidth: "860px" }}>
+      <h2 style={{ fontSize: "clamp(28px,3.6vw,42px)", marginBottom: "16px" }}>Buying your first home in Raleigh or anywhere in the Triangle</h2>
+      <p style={{ fontSize: "18px", lineHeight: 1.6 }}>Michael Martin and Martin Mortgage Group, powered by Fairway, help first-time buyers in Raleigh, Cary, Apex, Holly Springs, Wake Forest, Durham and the rest of the Triangle. We compare low down payment conventional, FHA and VA loans side by side, check whether you qualify for the NC Housing Finance Agency&apos;s NC Home Advantage Mortgage and its down payment help, and build a plan before you start touring homes.</p>
+      <ul style={{ fontSize: "17px", lineHeight: 1.7, color: "var(--slate)", marginTop: "18px", paddingLeft: "20px" }}>
+      <li><strong>Less than 20% down:</strong> conventional loans can start at 3% down for first-time buyers, FHA at 3.5%, and VA at zero down for eligible veterans.</li>
+      <li><strong>State programs:</strong> NC Home Advantage has income and price limits, so we check those first. See <Link href="/down-payment-assistance">down payment assistance</Link>.</li>
+      <li><strong>North Carolina contracts:</strong> your due diligence fee and earnest money are separate from your down payment, so we plan for them up front.</li>
+      </ul>
+      </div>
+      </section>
       <section className="chain" id="faqs" style={{ background: "#fff", paddingTop: "80px" }}>
       <div className="wrap">
       <div className="eyebrow">The Questions Everyone Has</div>
